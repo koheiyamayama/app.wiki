@@ -10,8 +10,8 @@
 
 # 目次
 - 目的
-- Stage1~簡単なSinatra製TODOアプリケーションを動作させる~
-- Stage2~DNSとHTTPSを導入する~
-- Stage3~JS/Image/StyleSheetを配信する~
-- Stage4~踏み台サーバとJenkinsデプロイを行う~
-- stage5~これ以降は未定~
+- Stage1\~簡単なSinatra製TODOアプリケーションを動作させる~
+- Stage2\~DNSとHTTPSを導入する~
+- Stage3\~JS/Image/StyleSheetを配信する~
+- Stage4\~踏み台サーバとJenkinsデプロイを行う~
+- stage5\~これ以降は未定~
