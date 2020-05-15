@@ -1,5 +1,5 @@
 - 目的
 - [Stage1\~簡単なSinatra製TODOアプリケーションを動作させる~](https://github.com/koheiyamayama/app/wiki/Stage1~%E7%B0%A1%E5%8D%98%E3%81%AASinatra%E8%A3%BDTODO%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E5%8B%95%E4%BD%9C%E3%81%95%E3%81%9B%E3%82%8B~)
-- [Stage2~DNSとHTTPSを導入する~]()
+- [Stage2~DNSとHTTPSを導入する~](https://github.com/koheiyamayama/app/wiki/Stage2~DNS%E3%81%A8HTTPS%E3%82%92%E5%B0%8E%E5%85%A5%E3%81%99%E3%82%8B~)
 - [Stage3~JS/Image/StyleSheetを配信する~]()
 - [Stage4~踏み台サーバとJenkinsデプロイを行う~]()
