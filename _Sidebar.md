@@ -1,5 +1,5 @@
 - 目的
-- Stage1
-- Stage2
-- Stage3
-- Stage4
+- Stage1~簡単なSinatra製TODOアプリケーションを動作させる~
+- Stage2~DNSとHTTPSを導入する~
+- Stage3~JS/Image/StyleSheetを配信する~
+- Stage4~踏み台サーバとJenkinsデプロイを行う~
