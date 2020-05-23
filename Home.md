@@ -11,6 +11,7 @@
 # やること
 ## Stage1\~簡単なSinatra製TODOアプリケーションを動作させる~
 <img width="1150" alt="スクリーンショット 2020-05-23 23 02 03" src="https://user-images.githubusercontent.com/24878170/82732659-7dfb0e00-9d49-11ea-9fa9-d84373807214.png">
+
 - LoadBalancerにはNginxを使用。
 - ApplicationServerにはSinatraを使用。
 - DataBaseにはmariadbを使用。
